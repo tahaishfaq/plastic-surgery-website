@@ -7,7 +7,7 @@ import { doctors, doctorsPageContent } from "@/data/doctors";
 export const metadata = {
   title: "Our Clinical Team | Rahman Plastic Surgery",
   description:
-    "Meet the surgeons and specialists at Rahman Plastic Surgery, led by Dr. Zahid, Medical Director.",
+    "Meet the consultant plastic surgeons and anesthesia specialist at Rahman Plastic Surgery in Islamabad, Lahore, and Multan.",
 };
 
 export default function DoctorsPage() {
@@ -25,8 +25,9 @@ export default function DoctorsPage() {
         <div className="mx-auto max-w-[1280px] space-y-20">
           {doctors.map((doctor, index) => (
             <article
+              id={doctor.id}
               key={doctor.id}
-              className={`grid gap-10 lg:grid-cols-2 lg:items-start lg:gap-16 ${index % 2 === 1 ? "lg:[&>div:first-child]:order-2" : ""}`}
+              className={`scroll-mt-36 grid gap-10 lg:grid-cols-2 lg:items-start lg:gap-16 ${index % 2 === 1 ? "lg:[&>div:first-child]:order-2" : ""}`}
             >
               <div className="relative aspect-[4/5] overflow-hidden border border-brand-line bg-brand-white">
                 <Image
@@ -36,6 +37,7 @@ export default function DoctorsPage() {
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className={[
                     "object-cover",
+                    doctor.image.className || "object-center",
                     !doctorsPageContent.isFinalized ? "scale-105 blur-[4px]" : "",
                   ].join(" ")}
                 />
@@ -47,6 +49,14 @@ export default function DoctorsPage() {
                 </h2>
                 {doctor.credentials ? (
                   <p className="mt-3 text-sm font-medium text-brand-muted">{doctor.credentials}</p>
+                ) : null}
+                {doctor.branchLabel ? (
+                  <p className="mt-3 text-sm font-medium uppercase tracking-[0.12em] text-brand-body">
+                    {doctor.branchLabel}
+                  </p>
+                ) : null}
+                {doctor.focus ? (
+                  <p className="mt-3 text-sm leading-6 text-brand-body">{doctor.focus}</p>
                 ) : null}
                 <p className="mt-6 text-base leading-7 text-brand-body">{doctor.bio}</p>
               </div>

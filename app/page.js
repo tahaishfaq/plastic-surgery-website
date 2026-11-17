@@ -9,6 +9,7 @@ import FeaturedBlogsSection from "@/components/sections/FeaturedBlogsSection";
 import FiveStepJourneySection from "@/components/sections/FiveStepJourneySection";
 import InternationalServicesSection from "@/components/sections/InternationalServicesSection";
 import LocationMapSection from "@/components/sections/LocationMapSection";
+import OurDoctorsSection from "@/components/sections/OurDoctorsSection";
 import PatientJourneyGallerySection from "@/components/sections/PatientJourneyGallerySection";
 import RecoveryJourneySection from "@/components/sections/RecoveryJourneySection";
 import StatisticsSection from "@/components/sections/StatisticsSection";
@@ -66,6 +67,7 @@ export default async function Home() {
         <PatientJourneyGallerySection />
         <StatisticsSection />
         <LocationMapSection />
+        <OurDoctorsSection />
         <FeaturedBlogsSection posts={featuredPosts} />
         <ConsultationFormSection />
       </main>

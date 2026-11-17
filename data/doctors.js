@@ -1,9 +1,8 @@
 export const doctorImages = {
-  zahidLatif: "/images/doctors/Dr%20Zahid%20Latif.png",
-  nadiyaTariq: "/images/doctors/Dr%20Nadia.png",
-  tariqShah: "/images/doctors/Dr.%20Tariq%20Shah.png",
-  rasheedUllahKhanKhattak: "/images/doctors/Dr.%20Rasheed%20Ullah%20Khan%20Khattak.png",
-  shahZahid: "/images/doctors/Dr.%20Shah%20Zahid.png",
+  nadiyaTariq: "/images/doctors/dr-nadiya-tariq.png",
+  mufassarNishatRana: "/images/doctors/dr-mufassar-nishat-rana.png",
+  muhammadAamirAdnan: "/images/doctors/dr-muhammad-aamir-adnan.png",
+  rasheedUllahKhanKhattak: "/images/doctors/dr-rasheed.png",
 };
 
 export const doctorsPageContent = {
@@ -17,36 +16,46 @@ export const doctorsPageContent = {
 
 export const doctors = [
   {
-    id: "zahid-latif",
-    name: "Dr. Zahid",
-    role: "Medical Director",
-    credentials: "Rahman Plastic Surgery",
-    bio: "Provides medical leadership across surgical planning, clinical standards, and patient care at Rahman Plastic Surgery.",
-    image: {
-      src: doctorImages.zahidLatif,
-      alt: "Dr. Zahid, Medical Director at Rahman Plastic Surgery.",
-    },
-  },
-  {
     id: "nadiya-tariq",
     name: "Dr. Nadiya Tariq",
-    role: "Plastic Surgeon",
-    credentials: "",
-    bio: "Works with patients across aesthetic and restorative procedures with careful attention to comfort, privacy, and follow-up care.",
+    role: "Consultant Plastic Surgeon",
+    credentials: "MBBS | FCPS",
+    branchId: "islamabad",
+    branchLabel: "Head of Department, Islamabad Branch",
+    bio: "Consultant plastic surgeon and head of department at the Islamabad branch of Rahman Plastic Surgery.",
     image: {
       src: doctorImages.nadiyaTariq,
-      alt: "Dr. Nadiya Tariq, Plastic Surgeon at Rahman Plastic Surgery.",
+      alt: "Dr. Nadiya Tariq, Consultant Plastic Surgeon and Head of Department at the Islamabad branch.",
+      className: "object-top",
     },
   },
   {
-    id: "tariq-shah",
-    name: "Dr. Tariq Shah",
-    role: "Plastic Surgeon",
-    credentials: "",
-    bio: "Contributes to surgical assessment and treatment planning across the clinic's plastic surgery services.",
+    id: "mufassar-nishat-rana",
+    name: "Prof. Dr. Mufassar Nishat Rana",
+    role: "Consultant Plastic Surgeon",
+    credentials: "MBBS, FCPS (PAK), FACS (USA)",
+    branchId: "lahore",
+    branchLabel: "Head of Department, Lahore Branch",
+    focus: "Tummy tuck, liposuction, and nose reshaping.",
+    bio: "Consultant plastic surgeon and head of department at the Lahore branch, with a clinical focus on tummy tuck, liposuction, and nose reshaping.",
     image: {
-      src: doctorImages.tariqShah,
-      alt: "Dr. Tariq Shah, Plastic Surgeon at Rahman Plastic Surgery.",
+      src: doctorImages.mufassarNishatRana,
+      alt: "Prof. Dr. Mufassar Nishat Rana, Consultant Plastic Surgeon and Head of Department at the Lahore branch.",
+      className: "object-[center_22%]",
+    },
+  },
+  {
+    id: "muhammad-aamir-adnan",
+    name: "Dr. Muhammad Aamir Adnan",
+    role: "Consultant Plastic Surgeon",
+    credentials: "MBBS, MS Plastic Surgery",
+    branchId: "multan",
+    branchLabel: "Head of Department, Multan Branch",
+    bio: "Consultant plastic surgeon and head of department at the Multan branch of Rahman Plastic Surgery.",
+    image: {
+      src: doctorImages.muhammadAamirAdnan,
+      alt: "Dr. Muhammad Aamir Adnan, Consultant Plastic Surgeon and Head of Department at the Multan branch.",
+      className: "object-top",
     },
   },
   {
@@ -58,17 +67,7 @@ export const doctors = [
     image: {
       src: doctorImages.rasheedUllahKhanKhattak,
       alt: "Dr. Rasheed Ullah Khan Khattak, Assistant Professor Anesthesia at Rahman Plastic Surgery.",
-    },
-  },
-  {
-    id: "shah-zahid",
-    name: "Dr. Shah Zahid",
-    role: "Consultant",
-    credentials: "",
-    bio: "Provides specialist consultation support within the Rahman Plastic Surgery clinical team.",
-    image: {
-      src: doctorImages.shahZahid,
-      alt: "Dr. Shah Zahid, Consultant at Rahman Plastic Surgery.",
+      className: "object-center",
     },
   },
 ];
