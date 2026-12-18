@@ -11,7 +11,7 @@ export default function BlogGridCard({ post }) {
       <Link
         href={articleHref}
         aria-label={`Read ${post.title}`}
-        className="flex h-full flex-col overflow-hidden rounded-[2px] border border-brand-line bg-brand-white transition-colors duration-200 hover:border-brand-primary focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
+        className="flex h-full flex-col overflow-hidden rounded-[2px] border border-brand-line bg-brand-white transition-[border-color] duration-150 ease-out hover:border-brand-primary focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
       >
         <div className="relative aspect-[4/3] overflow-hidden bg-brand-paper">
           <Image
@@ -19,7 +19,7 @@ export default function BlogGridCard({ post }) {
             alt={post.imageAlt || ""}
             fill
             sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 1279px) 50vw, 25vw"
-            className="object-cover transition-transform duration-300 ease-out group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+            className="object-cover outline outline-1 -outline-offset-1 outline-black/10 transition-transform duration-300 ease-out group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
           />
         </div>
 

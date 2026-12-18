@@ -24,14 +24,14 @@ export default function StrongCtaSection() {
           <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">
             {strongCtaContent.eyebrow}
           </p>
-          <h2 className="mt-6 max-w-lg font-instrument text-4xl font-semibold leading-[1.02] tracking-[-0.04em] sm:text-5xl lg:text-[3.25rem]">
+          <h2 className="mt-5 max-w-lg font-instrument text-4xl font-semibold leading-[1.02] tracking-[-0.04em] sm:text-5xl lg:text-[3.25rem]">
             {strongCtaContent.title}
           </h2>
           <p className="mt-5 max-w-md text-base leading-7 text-white/72 sm:text-lg">
             {strongCtaContent.description}
           </p>
 
-          <div className="mt-10 flex w-full max-w-xl flex-col gap-3 sm:flex-row sm:items-stretch">
+          <div className="mt-8 flex w-full max-w-xl flex-col gap-3 sm:flex-row sm:items-stretch sm:gap-4">
             {strongCtaContent.actions.map((action) => {
               const Icon = actionIcons[action.id] ?? ArrowRight;
               const isWhatsApp = action.id === "whatsapp";
@@ -64,7 +64,7 @@ export default function StrongCtaSection() {
             alt={strongCtaContent.image.alt}
             fill
             sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover object-center"
+            className="object-cover object-center outline outline-1 -outline-offset-1 outline-black/10"
           />
         </div>
       </div>

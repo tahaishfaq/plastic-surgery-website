@@ -5,7 +5,7 @@ export default function TestimonialsSection() {
   return (
     <section id="testimonials" className="scroll-mt-24 bg-brand-paper px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
       <div className="mx-auto max-w-[1280px]">
-        <div className="max-w-2xl">
+        <div className="max-w-2xl border-b border-brand-line pb-10 lg:pb-12">
           <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">
             {testimonialsContent.eyebrow}
           </p>

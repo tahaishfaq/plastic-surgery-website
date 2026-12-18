@@ -11,18 +11,18 @@ const cardImageClass = {
 
 export default function OurDoctorsSection() {
   return (
-    <section id="our-doctors" aria-labelledby="our-doctors-heading" className="scroll-mt-36 bg-brand-white py-20 lg:py-24">
+    <section id="our-doctors" aria-labelledby="our-doctors-heading" className="scroll-mt-24 bg-brand-white py-20 lg:py-28">
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-12">
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between sm:gap-12">
           <div className="max-w-2xl">
             <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">Clinical team</p>
             <h2
               id="our-doctors-heading"
-              className="mt-4 font-instrument text-4xl font-semibold tracking-[-0.04em] text-brand-ink sm:text-5xl"
+              className="mt-5 font-instrument text-4xl font-semibold leading-[1.02] tracking-[-0.04em] text-brand-ink sm:text-5xl lg:text-[3.25rem]"
             >
               Our Doctors
             </h2>
-            <p className="mt-4 max-w-xl text-base leading-7 text-brand-body">
+            <p className="mt-5 max-w-xl text-base leading-7 text-brand-body sm:text-lg">
               Consultant plastic surgeons at the Islamabad, Lahore, and Multan branches, with anesthesia support for
               surgical care.
             </p>
@@ -30,13 +30,13 @@ export default function OurDoctorsSection() {
 
           <Link
             href="/doctors"
-            className="inline-flex min-h-11 shrink-0 items-center self-start border border-brand-primary px-5 py-3 text-sm font-bold uppercase tracking-[0.12em] text-brand-ink transition-colors duration-150 hover:border-brand-primary-hover hover:text-brand-primary-hover sm:self-auto"
+            className="inline-flex min-h-11 shrink-0 items-center self-start rounded-[2px] border border-brand-primary px-5 py-3 text-sm font-bold uppercase tracking-[0.12em] text-brand-ink transition-[color,border-color,transform] duration-150 ease-out hover:border-brand-primary-hover hover:text-brand-primary-hover active:scale-[0.96] focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-brand-primary motion-reduce:active:scale-100 sm:self-auto"
           >
             Meet the team
           </Link>
         </div>
 
-        <ul className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:mt-16 lg:grid-cols-4">
           {doctors.map((doctor) => (
             <li key={doctor.id} className="min-w-0">
               <Link

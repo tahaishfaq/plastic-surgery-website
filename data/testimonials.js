@@ -20,9 +20,9 @@ export function getYouTubeThumbnail(videoId, quality = "maxres") {
 
 export const testimonialsContent = {
   eyebrow: "Patient Stories",
-  title: "Patient Testimonials",
+  title: "In their words",
   description:
-    "Hear from patients who trusted our team for their plastic surgery journey in Pakistan.",
+    "Short patient videos and reviews from people who planned consultation, surgery, and recovery with our team in Pakistan.",
   slides: [
     {
       id: "slide-01",

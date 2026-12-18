@@ -29,25 +29,30 @@ export default async function Home() {
     <div className="min-h-screen bg-brand-paper">
       <Header />
       <main id="main-content">
-        <section id="home" className="relative isolate overflow-hidden bg-brand-paper px-5 py-24 text-brand-ink sm:px-8 lg:min-h-[620px] lg:px-12 lg:py-32">
+        <section
+          id="home"
+          className="relative isolate overflow-hidden bg-brand-paper px-5 py-20 text-brand-ink sm:px-8 lg:min-h-[620px] lg:px-12 lg:py-28"
+        >
           <Image
             src="/assets/hero-clinic.png"
-            alt=""
+            alt="Calm clinical consultation setting at Rahman Plastic Surgery"
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center"
+            className="object-cover object-center outline outline-1 -outline-offset-1 outline-black/10"
           />
-          <div aria-hidden="true" className="absolute inset-0 bg-brand-paper/35" />
+          <div aria-hidden="true" className="absolute inset-0 bg-brand-paper/40" />
           <div className="relative z-10 mx-auto flex max-w-[1280px] flex-col justify-end lg:min-h-[360px]">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">{siteConfig.name}</p>
-            <h1 className="mt-5 max-w-[930px] font-instrument text-5xl font-semibold leading-[0.98] tracking-[-0.05em] sm:text-6xl lg:text-7xl">
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">
+              {siteConfig.name}
+            </p>
+            <h1 className="mt-4 max-w-[18ch] font-instrument text-5xl font-semibold leading-[0.98] tracking-[-0.05em] sm:mt-5 sm:text-6xl lg:text-7xl">
               <HighlightedWord tone="light">Transform</HighlightedWord> Your Body With Confidence
             </h1>
-            <p className="mt-6 max-w-xl text-base leading-7 text-brand-body sm:text-lg">
+            <p className="mt-5 max-w-xl text-base leading-7 text-brand-body sm:text-lg">
               Expert Tummy Tuck and Liposuction procedures for natural-looking results.
             </p>
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4">
               <Button href="#consultation">Book Consultation</Button>
               <Button href={getWhatsAppUrl()} variant="outline">
                 WhatsApp Us

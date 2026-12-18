@@ -1,19 +1,22 @@
 export const aboutPageContent = {
   isFinalized: true,
   hero: {
+    eyebrow: "Our Clinic",
     title: "About Us",
     description:
       "Welcome to Rahman Plastic Surgery, Pakistan's leading destination for advanced plastic, cosmetic, and reconstructive surgery.",
   },
   intro: {
+    eyebrow: "Who we are",
     paragraphs: [
       "With a commitment to excellence, innovation, and patient-centered care, we proudly stand as one of Pakistan's largest and most comprehensive plastic surgery teams, bringing together highly skilled surgeons, medical professionals, and dedicated patient care specialists under one roof.",
       "At Rahman Plastic Surgery, we believe that aesthetic transformation is not just about changing appearances. It's about restoring confidence, enhancing self-esteem, and improving quality of life. Our team is dedicated to delivering exceptional results through the latest surgical techniques, state-of-the-art technology, and internationally recognized standards of patient safety.",
     ],
   },
   procedures: {
-    heading: "Procedures We Offer",
-    intro: "We offer a comprehensive range of cosmetic and reconstructive procedures, including:",
+    eyebrow: "Care offering",
+    heading: "Procedures we offer",
+    intro: "A comprehensive range of cosmetic and reconstructive procedures, including:",
     items: [
       "Rhinoplasty (Nose Reshaping Surgery)",
       "Tummy Tuck (Abdominoplasty)",
@@ -26,7 +29,8 @@ export const aboutPageContent = {
     ],
   },
   approach: {
-    heading: "Personalized Patient Care",
+    eyebrow: "Our approach",
+    heading: "Personalized patient care",
     body: "Every patient is unique, and so is their journey. Our approach focuses on personalized treatment plans tailored to each individual's needs, goals, and expectations. From the initial consultation to post-operative care, our team ensures that every patient receives the highest level of professionalism, comfort, and support.",
     image: {
       src: "/assets/about-us.png",
@@ -34,9 +38,10 @@ export const aboutPageContent = {
     },
   },
   international: {
-    heading: "International Patients and VIP Services",
+    eyebrow: "Medical tourism",
+    heading: "International patients and VIP services",
     intro:
-      "We proudly welcome patients from around the world and offer exclusive VIP services for international patients. Our dedicated international patient team assists with:",
+      "We welcome patients from around the world and offer dedicated VIP support for international care. Our international patient team assists with:",
     items: [
       "Online consultations and treatment planning",
       "Appointment scheduling and priority services",
@@ -49,7 +54,8 @@ export const aboutPageContent = {
       "Our goal is to make every international patient's experience in Pakistan comfortable, safe, and completely stress-free.",
   },
   whyChoose: {
-    heading: "Why Choose Rahman Plastic Surgery?",
+    eyebrow: "Clinic strengths",
+    heading: "Why choose Rahman Plastic Surgery",
     items: [
       "One of Pakistan's Largest Plastic Surgery Teams",
       "Experienced and Highly Qualified Surgeons",
@@ -63,16 +69,18 @@ export const aboutPageContent = {
   closing:
     "At Rahman Plastic Surgery, we are honored to be a trusted name in aesthetic and reconstructive surgery, helping thousands of patients achieve their desired transformation with confidence and care.",
   vision: {
-    heading: "Our Vision",
+    eyebrow: "Direction",
+    heading: "Our vision",
     body: "To become the most trusted and internationally recognized center for plastic and cosmetic surgery in Pakistan by delivering excellence, innovation, and compassionate patient care.",
   },
   mission: {
-    heading: "Our Mission",
+    eyebrow: "Purpose",
+    heading: "Our mission",
     body: "To provide world-class plastic surgery services with the highest standards of safety, professionalism, and patient satisfaction while creating life-changing transformations for every individual we serve.",
   },
-  tagline: "One Stop Solution for All Your Plastic Surgery Needs.",
+  tagline: "One stop solution for all your plastic surgery needs.",
   cta: {
-    label: "Request a Consultation",
+    label: "Request a consultation",
     href: "/contact#consultation",
   },
 };

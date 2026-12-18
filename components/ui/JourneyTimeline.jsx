@@ -14,7 +14,7 @@ const iconMap = {
   "heart-pulse": HeartPulse,
 };
 
-function StepIcon({ name, size = 22, className = "" }) {
+function StepIcon({ name, size = 20, className = "" }) {
   const Icon = iconMap[name] ?? Upload;
   return <Icon aria-hidden="true" size={size} strokeWidth={1.5} className={className} />;
 }
@@ -24,10 +24,10 @@ function StepCard({ step, align = "left" }) {
 
   return (
     <article
-      className={`group relative overflow-hidden rounded-[2px] border border-brand-line bg-brand-paper p-6 shadow-[0_16px_48px_-28px_rgba(43,35,30,0.28)] transition-transform duration-300 ease-out hover:-translate-y-0.5 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${textAlign}`}
+      className={`group relative overflow-hidden rounded-[2px] border border-brand-line bg-brand-paper p-6 transition-[border-color,background-color] duration-150 ease-out hover:border-brand-primary hover:bg-brand-white ${textAlign}`}
     >
       <div className={`relative z-1 flex items-center gap-3 ${align === "right" ? "justify-end" : ""}`}>
-        <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white text-brand-primary">
+        <div className="flex size-10 shrink-0 items-center justify-center rounded-[2px] border border-brand-line bg-brand-white text-brand-primary transition-[border-color,background-color] duration-150 group-hover:border-brand-primary/40 group-hover:bg-brand-soft-blue">
           <StepIcon name={step.icon} />
         </div>
         <h3 className="text-lg font-bold leading-snug text-brand-ink">{step.title}</h3>
@@ -43,21 +43,21 @@ function StepCard({ step, align = "left" }) {
 export default function JourneyTimeline({ steps }) {
   return (
     <>
-      <ol className="relative mt-14 lg:hidden">
+      <ol className="relative mt-12 lg:hidden">
         <span aria-hidden="true" className="absolute bottom-6 left-[11px] top-3 w-px bg-brand-line" />
 
         {steps.map((step, index) => (
-          <li key={step.title} className={`relative pl-12 ${index < steps.length - 1 ? "pb-12" : "pb-2"}`}>
+          <li key={step.title} className={`relative pl-12 ${index < steps.length - 1 ? "pb-10" : "pb-2"}`}>
             <span
               aria-hidden="true"
-              className="absolute left-[11px] top-6 z-10 size-3.5 -translate-x-1/2 rounded-full border-2 border-brand-white bg-brand-primary shadow-sm"
+              className="absolute left-[11px] top-6 z-10 size-3.5 -translate-x-1/2 rounded-full border-2 border-brand-white bg-brand-primary"
             />
             <StepCard step={step} />
           </li>
         ))}
       </ol>
 
-      <ol className="relative mx-auto mt-16 hidden max-w-5xl lg:block">
+      <ol className="relative mx-auto mt-14 hidden max-w-5xl lg:block">
         <span
           aria-hidden="true"
           className="absolute bottom-8 left-1/2 top-8 w-px -translate-x-1/2 bg-brand-line"
@@ -67,10 +67,10 @@ export default function JourneyTimeline({ steps }) {
           const cardOnRight = index % 2 === 0;
 
           return (
-            <li key={step.title} className="relative grid grid-cols-2 items-center gap-10 py-8">
+            <li key={step.title} className="relative grid grid-cols-2 items-center gap-10 py-7">
               <span
                 aria-hidden="true"
-                className="absolute left-1/2 top-1/2 z-20 size-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-brand-white bg-brand-primary shadow-sm"
+                className="absolute left-1/2 top-1/2 z-20 size-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-brand-white bg-brand-primary"
               />
 
               {cardOnRight ? (

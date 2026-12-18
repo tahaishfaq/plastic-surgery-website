@@ -101,19 +101,22 @@ export default function ConsultationFormSection() {
   };
 
   const fieldClass =
-    "min-h-12 w-full rounded-[2px] border border-brand-line bg-brand-white px-4 text-sm text-brand-ink outline-none transition-[border-color,box-shadow] duration-200 focus:border-brand-primary focus:shadow-[0_0_0_3px_rgba(168,141,112,0.18)]";
+    "min-h-12 w-full rounded-[2px] border border-brand-line bg-brand-white px-4 text-sm text-brand-ink outline-none transition-[border-color,box-shadow] duration-150 ease-out focus:border-brand-primary focus:shadow-[0_0_0_3px_rgba(168,141,112,0.18)]";
 
   return (
-    <section id="consultation" className="scroll-mt-24 bg-brand-paper px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
+    <section id="consultation" className="scroll-mt-24 bg-brand-paper px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
       <div className="mx-auto max-w-[1280px]">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)] lg:items-start lg:gap-16 xl:gap-20">
           <aside className="max-w-md lg:sticky lg:top-28">
-            <h2 className="font-instrument text-4xl font-semibold leading-[1.02] tracking-[-0.04em] text-brand-ink sm:text-5xl lg:text-[3.25rem]">
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">
+              Get in touch
+            </p>
+            <h2 className="mt-5 font-instrument text-4xl font-semibold leading-[1.02] tracking-[-0.04em] text-brand-ink sm:text-5xl lg:text-[3.25rem]">
               {consultationContent.title}
             </h2>
             <p className="mt-5 text-base leading-7 text-brand-body sm:text-lg">{consultationContent.description}</p>
 
-            <div className="mt-10 space-y-4 border-t border-brand-line pt-10">
+            <div className="mt-10 space-y-3 border-t border-brand-line pt-8">
               {consultationContent.contactPaths.map((path) => {
                 const isWhatsApp = path.kind === "whatsapp";
 
@@ -121,22 +124,22 @@ export default function ConsultationFormSection() {
                   <a
                     key={path.id}
                     href={path.href}
-                    className="group flex items-start justify-between gap-4 border border-brand-line bg-brand-white px-5 py-4 transition-colors duration-200 hover:border-brand-primary/50"
+                    className="group flex items-start justify-between gap-4 rounded-[2px] border border-brand-line bg-brand-white px-5 py-4 transition-[border-color,background-color] duration-150 ease-out hover:border-brand-primary hover:bg-brand-white focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-brand-primary"
                   >
-                    <div className="flex items-start gap-3">
+                    <div className="flex min-w-0 items-start gap-3">
                       {isWhatsApp ? (
                         <WhatsAppIcon className="mt-0.5 size-[18px] shrink-0 text-brand-primary" />
                       ) : (
                         <Phone aria-hidden="true" className="mt-0.5 shrink-0 text-brand-primary" size={18} strokeWidth={1.5} />
                       )}
-                      <div>
+                      <div className="min-w-0">
                         <p className="text-sm font-bold text-brand-ink">{path.label}</p>
                         <p className="mt-1 text-sm leading-6 text-brand-body">{path.value}</p>
                       </div>
                     </div>
                     <ArrowUpRight
                       aria-hidden="true"
-                      className="shrink-0 text-brand-primary transition-transform duration-200 group-hover:-translate-y-px group-hover:translate-x-px"
+                      className="shrink-0 text-brand-primary"
                       size={16}
                     />
                   </a>
@@ -145,7 +148,7 @@ export default function ConsultationFormSection() {
             </div>
           </aside>
 
-          <div className="border border-brand-line bg-brand-white p-6 shadow-[0_24px_60px_-44px_rgba(43,35,30,0.22)] sm:p-8 lg:p-10">
+          <div className="rounded-[2px] border border-brand-line bg-brand-white p-6 sm:p-8 lg:p-10">
             <form className="space-y-5" onSubmit={handleSubmit(onSubmit)} noValidate>
               <div className="grid gap-5 sm:grid-cols-2">
                 <FormField id="fullName" label="Full name" error={errors.fullName?.message}>
