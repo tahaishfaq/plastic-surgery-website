@@ -26,7 +26,7 @@ export default function ProcedureDetailSection({
 
         <div className={imageOnRight ? "lg:order-1" : ""}>
           {detail.eyebrow ? (
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary">{detail.eyebrow}</p>
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">{detail.eyebrow}</p>
           ) : null}
           <h2
             className={`font-instrument text-4xl font-semibold tracking-[-0.04em] text-brand-ink sm:text-5xl ${detail.eyebrow ? "mt-4" : ""}`}

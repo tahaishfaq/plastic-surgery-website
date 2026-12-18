@@ -7,7 +7,7 @@ export default function FeaturedProceduresHero() {
     <section className="bg-brand-paper px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
       <div className="mx-auto grid max-w-[1280px] gap-12 lg:grid-cols-2 lg:items-center lg:gap-16">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary">
+          <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">
             {proceduresPageHero.eyebrow}
           </p>
           <h1 className="mt-5 max-w-xl font-instrument text-4xl font-semibold leading-[1.02] tracking-[-0.04em] text-brand-ink sm:text-5xl lg:text-6xl">

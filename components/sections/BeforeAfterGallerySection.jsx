@@ -24,7 +24,7 @@ export default function BeforeAfterGallerySection() {
       <div className="mx-auto max-w-[1280px] pt-12 sm:pt-14 lg:pt-16">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-start lg:justify-between lg:gap-12">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary">
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">
               {beforeAfterContent.eyebrow}
             </p>
             <h2 className="mt-5 font-instrument text-4xl font-semibold leading-[1.02] tracking-[-0.04em] sm:text-5xl lg:text-[3.25rem]">
@@ -45,7 +45,7 @@ export default function BeforeAfterGallerySection() {
 
         <div className="mt-12 grid gap-10 lg:mt-16 lg:grid-cols-[minmax(0,220px)_minmax(0,1fr)] lg:items-start lg:gap-14 xl:grid-cols-[minmax(0,260px)_minmax(0,1fr)] xl:gap-20">
           <div
-            className="flex gap-5 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] lg:flex-col lg:gap-0 lg:overflow-visible [&::-webkit-scrollbar]:hidden"
+            className="flex snap-x snap-mandatory gap-5 overflow-x-auto overscroll-x-contain pb-2 [-ms-overflow-style:none] [scrollbar-width:none] lg:flex-col lg:snap-none lg:gap-0 lg:overflow-visible lg:pb-0 [&::-webkit-scrollbar]:hidden"
             role="tablist"
             aria-label="Before and after categories"
           >
@@ -58,10 +58,10 @@ export default function BeforeAfterGallerySection() {
                   type="button"
                   role="tab"
                   aria-selected={isActive}
-                  className={`shrink-0 border-b-2 pb-3 text-left text-xs font-bold uppercase tracking-[0.16em] transition-colors sm:text-sm lg:border-b-0 lg:border-l-2 lg:px-0 lg:py-4 lg:pl-5 ${
+                  className={`min-h-11 shrink-0 snap-start border-b-2 pb-3 text-left text-xs font-bold uppercase tracking-[0.16em] transition-colors sm:text-sm lg:border-b-0 lg:border-l-2 lg:px-0 lg:py-4 lg:pl-5 ${
                     isActive
-                      ? "border-brand-primary text-brand-primary lg:border-l-brand-primary"
-                      : "border-transparent text-white/50 hover:text-white/75 lg:border-l-transparent"
+                      ? "border-brand-primary text-brand-primary-hover lg:border-l-brand-primary lg:text-brand-primary"
+                      : "border-transparent text-white/70 hover:text-white lg:border-l-transparent"
                   }`}
                   onClick={() => setActiveCategory(category.id)}
                 >

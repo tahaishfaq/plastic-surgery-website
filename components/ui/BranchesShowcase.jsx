@@ -35,7 +35,7 @@ function BranchShowcaseCard({ branch, selected = false, onSelect }) {
       </div>
 
       <div className="mt-4 border-t border-brand-line pt-4">
-        <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-brand-primary">{branch.landmark}</p>
+        <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-brand-primary-hover">{branch.landmark}</p>
         <div className="mt-2 flex items-start justify-between gap-3">
           <h3 className="font-instrument text-xl font-semibold tracking-[-0.03em] text-brand-ink sm:text-[1.35rem]">
             {branch.city}

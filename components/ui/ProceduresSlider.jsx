@@ -23,7 +23,7 @@ export default function ProceduresSlider({ cards }) {
         direction: "forward",
         stopOnMouseEnter: true,
         stopOnInteraction: false,
-        stopOnFocusIn: false,
+        stopOnFocusIn: true,
         playOnInit: true,
         startDelay: 0,
       }),
@@ -71,7 +71,6 @@ export default function ProceduresSlider({ cards }) {
   if (!cards.length) return null;
 
   const hasMultipleCards = cards.length > 1;
-  const loopCards = hasMultipleCards ? [...cards, ...cards, ...cards] : cards;
 
   return (
     <Carousel
@@ -81,16 +80,13 @@ export default function ProceduresSlider({ cards }) {
       opts={{
         align: "start",
         loop: hasMultipleCards,
-        containScroll: false,
+        containScroll: "trimSnaps",
       }}
       plugins={hasMultipleCards ? [autoScrollPlugin] : []}
     >
       <CarouselContent className="-ml-px">
-        {loopCards.map((card, index) => (
-          <CarouselItem
-            key={`${card.id}-${index}`}
-            className="basis-[85%] pl-px sm:basis-1/2 lg:basis-1/3 xl:basis-1/4"
-          >
+        {cards.map((card) => (
+          <CarouselItem key={card.id} className="basis-[85%] pl-px sm:basis-1/2 lg:basis-1/3 xl:basis-1/4">
             <FeaturedProcedureShowcaseCard card={card} />
           </CarouselItem>
         ))}

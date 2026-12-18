@@ -41,9 +41,9 @@ const iconMap = {
   instagram: InstagramIcon,
 };
 
-export default function SocialLinks({ className = "" }) {
+export default function SocialLinks({ className = "", compact = false }) {
   return (
-    <div className={`flex flex-wrap items-center gap-3 ${className}`}>
+    <div className={`flex flex-wrap items-center ${compact ? "gap-2" : "gap-3"} ${className}`}>
       {socialLinks.map((link) => {
         const Icon = iconMap[link.id];
 
@@ -54,7 +54,9 @@ export default function SocialLinks({ className = "" }) {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Follow Rahman Plastic Surgery on ${link.label}`}
-            className="inline-flex size-11 items-center justify-center rounded-full border border-white/20 text-white/75 transition-colors duration-200 hover:border-brand-primary hover:text-white"
+            className={`inline-flex items-center justify-center rounded-full border border-white/20 text-white/75 transition-colors duration-200 hover:border-brand-primary hover:text-white ${
+              compact ? "size-9" : "size-11"
+            }`}
           >
             <Icon />
           </a>

@@ -28,7 +28,7 @@ export default function ContactPage() {
             </div>
 
             <div className="border border-brand-line bg-brand-paper p-6 sm:p-7">
-              <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand-primary">Main Branch</p>
+              <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand-primary-hover">Main Branch</p>
               <p className="mt-3 font-instrument text-2xl font-semibold tracking-[-0.03em] text-brand-ink">
                 {siteConfig.address}
               </p>

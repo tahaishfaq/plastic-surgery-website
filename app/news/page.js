@@ -26,7 +26,7 @@ export default async function BlogsPage() {
     <SiteShell>
       <section className="border-b border-brand-line bg-brand-paper px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-[1280px]">
-          <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary">Patient resources</p>
+          <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">Patient resources</p>
           <h1 className="mt-5 max-w-4xl font-instrument text-5xl font-semibold leading-[0.98] tracking-[-0.05em] text-brand-ink sm:text-6xl lg:text-7xl">
             Plastic Surgery Blogs
           </h1>
@@ -65,7 +65,7 @@ export default async function BlogsPage() {
         <section aria-labelledby="all-blogs-heading" className="border-t border-brand-line bg-brand-paper px-5 py-16 sm:px-8 lg:px-12 lg:py-24">
           <div className="mx-auto max-w-[1280px]">
             <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary">Explore the library</p>
+              <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">Explore the library</p>
               <h2 id="all-blogs-heading" className="mt-4 font-instrument text-4xl font-semibold tracking-[-0.04em] text-brand-ink sm:text-5xl">
                 More patient guides
               </h2>

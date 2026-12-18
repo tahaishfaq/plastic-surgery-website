@@ -4,12 +4,12 @@
   --color-ink: #2b231e;
   --color-ink-soft: #3c322c;
   --color-primary: #a88d70;
-  --color-primary-hover: #90755a;
+  --color-primary-hover: #806854;
   --color-paper: #f8f2eb;
   --color-white: #fffdfb;
   --color-text: #2c2521;
-  --color-body: #665d57;
-  --color-muted: #9f8f80;
+  --color-body: #5a514c;
+  --color-muted: #6f5f52;
   --color-line: #e5dcd2;
   --color-soft-blue: #f1e7dd;
   --color-soft-navy: #ede1d5;
@@ -40,6 +40,14 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+  scroll-padding-bottom: 5.5rem;
+}
+
+@media (min-width: 1024px) {
+  html {
+    scroll-padding-bottom: 0;
+  }
 }
 
 body {
@@ -106,14 +114,19 @@ body {
     font-weight: 600;
     letter-spacing: -0.03em;
     line-height: 1.2;
-    margin-top: 2.5rem;
+    margin-top: 2rem;
   }
 
   .prose-clinic h3 {
     color: var(--color-ink);
     font-size: 1.125rem;
     font-weight: 700;
-    margin-top: 2rem;
+    margin-top: 1.5rem;
+  }
+
+  .prose-clinic h2:first-child,
+  .prose-clinic h3:first-child {
+    margin-top: 0;
   }
 
   .prose-clinic p {

@@ -9,7 +9,7 @@ export default function FeaturedBlogsSection({ posts = [] }) {
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col gap-7 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary">Top blogs</p>
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">Top blogs</p>
             <h2
               id="featured-blogs-heading"
               className="mt-4 font-instrument text-4xl font-semibold tracking-[-0.04em] text-brand-ink sm:text-5xl"

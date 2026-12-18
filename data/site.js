@@ -72,7 +72,7 @@ export const clinicBranches = [
 
 export const siteConfig = {
   name: "Rahman Plastic Surgery",
-  tagline: "Precision care. Natural-looking confidence.",
+  tagline: "Surgeon-led body contouring for patients in Pakistan and abroad.",
   phone: contactPhones[0].display,
   phones: contactPhones,
   whatsappNumber: contactPhones[0].e164,

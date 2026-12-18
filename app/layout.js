@@ -26,7 +26,7 @@ export const metadata = {
     title: "Rahman Plastic Surgery | Tummy Tuck & Liposuction in Pakistan",
     description:
       "Personalized body contouring care for patients in Pakistan and abroad.",
-    ...(siteUrl ? { images: ["/images/placeholders/og-placeholder.svg"] } : {}),
+    ...(siteUrl ? { images: ["/assets/hero-clinic.png"] } : {}),
   },
 };
 

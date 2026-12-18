@@ -29,7 +29,7 @@ export default function FeaturedProceduresSection() {
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
           <div className="max-w-2xl">
-            <p className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.22em] text-brand-primary">
+            <p className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">
              
               {homepageProceduresContent.eyebrow}
             </p>

@@ -63,7 +63,7 @@ function TestimonialSlide({ slide, onPlay }) {
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-3">
                   <StarRating count={review.rating} size={13} />
-                  <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-brand-primary">
+                  <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-brand-primary-hover">
                     {review.source}
                   </span>
                 </div>
@@ -157,7 +157,7 @@ export default function TestimonialVideoSlider({ slides }) {
               </div>
             ) : (
               <div className="rounded-[2px] border border-white/15 bg-brand-ink px-6 py-10 text-center text-white">
-                <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand-primary">Video testimonial</p>
+                <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand-primary-hover">Video testimonial</p>
                 <p className="mt-4 text-base leading-7 text-white/80">
                   This patient video will be available here once approved for publication.
                 </p>

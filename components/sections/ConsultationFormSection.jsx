@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { useForm } from "react-hook-form";
-import { ArrowUpRight, MessageCircle, Phone } from "lucide-react";
+import { ArrowUpRight, Phone } from "lucide-react";
+import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
 import Button from "@/components/ui/Button";
 import { consultationContent } from "@/data/consultation";
 import { procedureOptions, validateConsultation } from "@/lib/validation";
@@ -114,7 +115,7 @@ export default function ConsultationFormSection() {
 
             <div className="mt-10 space-y-4 border-t border-brand-line pt-10">
               {consultationContent.contactPaths.map((path) => {
-                const Icon = path.kind === "whatsapp" ? MessageCircle : Phone;
+                const isWhatsApp = path.kind === "whatsapp";
 
                 return (
                   <a
@@ -123,7 +124,11 @@ export default function ConsultationFormSection() {
                     className="group flex items-start justify-between gap-4 border border-brand-line bg-brand-white px-5 py-4 transition-colors duration-200 hover:border-brand-primary/50"
                   >
                     <div className="flex items-start gap-3">
-                      <Icon aria-hidden="true" className="mt-0.5 shrink-0 text-brand-primary" size={18} strokeWidth={1.5} />
+                      {isWhatsApp ? (
+                        <WhatsAppIcon className="mt-0.5 size-[18px] shrink-0 text-brand-primary" />
+                      ) : (
+                        <Phone aria-hidden="true" className="mt-0.5 shrink-0 text-brand-primary" size={18} strokeWidth={1.5} />
+                      )}
                       <div>
                         <p className="text-sm font-bold text-brand-ink">{path.label}</p>
                         <p className="mt-1 text-sm leading-6 text-brand-body">{path.value}</p>

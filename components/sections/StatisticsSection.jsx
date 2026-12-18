@@ -14,7 +14,7 @@ export default function StatisticsSection() {
       <div className="relative mx-auto max-w-[1280px]">
         <div className="grid gap-14 lg:grid-cols-[minmax(0,0.44fr)_minmax(0,0.56fr)] lg:items-end lg:gap-16 xl:gap-20">
           <header className="max-w-md lg:max-w-lg">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary">
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">
               {statisticsContent.eyebrow}
             </p>
             <h2 className="mt-5 font-instrument text-4xl font-semibold leading-[1.02] tracking-[-0.04em] sm:text-5xl lg:text-[3.25rem]">

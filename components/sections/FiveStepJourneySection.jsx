@@ -4,7 +4,7 @@ import { journeyStepsContent } from "@/data/journeySteps";
 
 export default function FiveStepJourneySection() {
   return (
-    <section id="patient-journey" className="scroll-mt-24 bg-white px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
+    <section id="patient-journey" className="scroll-mt-24 bg-brand-white px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
       <div className="mx-auto max-w-[1280px]">
         <SectionHeading
           eyebrow={journeyStepsContent.eyebrow}

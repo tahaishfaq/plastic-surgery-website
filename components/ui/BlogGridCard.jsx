@@ -25,7 +25,7 @@ export default function BlogGridCard({ post }) {
 
         <div className="flex flex-1 flex-col p-4 sm:p-5">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-bold uppercase leading-4 tracking-[0.11em] text-brand-muted">
-            <span className="text-brand-primary">{post.category}</span>
+            <span className="text-brand-primary-hover">{post.category}</span>
             <span aria-hidden="true" className="h-px w-4 bg-brand-line" />
             <time dateTime={post.publishedAt}>{formatBlogDate(post.publishedAt)}</time>
           </div>
@@ -38,7 +38,7 @@ export default function BlogGridCard({ post }) {
 
           <div className="mt-auto flex items-center justify-between gap-3 border-t border-brand-line pt-4 text-[11px]">
             <span className="text-brand-muted">{post.readingMinutes} min read</span>
-            <span className="inline-flex items-center gap-1.5 font-bold uppercase tracking-[0.1em] text-brand-primary">
+            <span className="inline-flex items-center gap-1.5 font-bold uppercase tracking-[0.1em] text-brand-primary-hover">
               Read blog
               <ArrowUpRight aria-hidden="true" size={13} strokeWidth={1.75} />
             </span>

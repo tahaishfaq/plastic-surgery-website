@@ -43,7 +43,7 @@ export default function DoctorsPage() {
                 />
               </div>
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary">{doctor.role}</p>
+                <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">{doctor.role}</p>
                 <h2 className="mt-4 font-instrument text-3xl font-semibold tracking-[-0.03em] text-brand-ink sm:text-4xl">
                   {doctor.name}
                 </h2>

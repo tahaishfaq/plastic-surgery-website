@@ -38,7 +38,7 @@ export default function CareersPage() {
                 <li key={role.id} className="py-8 first:pt-10">
                   <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between lg:gap-10">
                     <div className="max-w-2xl">
-                      <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-primary">
+                      <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand-primary-hover">
                         {[role.location, role.type].filter(Boolean).join(" · ")}
                       </p>
                       <h3 className="mt-3 font-instrument text-2xl font-semibold tracking-[-0.03em] text-brand-ink">

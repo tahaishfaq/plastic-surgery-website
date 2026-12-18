@@ -4,7 +4,7 @@ export default function SectionHeading({ eyebrow, title, description, align = "l
   return (
     <div className={`flex max-w-3xl flex-col ${alignment}`}>
       {eyebrow ? (
-        <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand-primary">
+        <p className="text-xs font-bold uppercase tracking-[0.2em] text-brand-primary-hover">
           {eyebrow}
         </p>
       ) : null}

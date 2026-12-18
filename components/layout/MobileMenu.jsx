@@ -1,11 +1,13 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ChevronDown, X } from "lucide-react";
+import { ChevronDown, Phone, X } from "lucide-react";
 import { navigationItems } from "@/data/navigation";
-import { getWhatsAppUrl } from "@/data/site";
+import { getTelUrl, getWhatsAppUrl, siteConfig } from "@/data/site";
 import Button from "@/components/ui/Button";
+import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
 
 export default function MobileMenu({ isOpen, onClose }) {
   const [expandedServices, setExpandedServices] = useState(false);
@@ -36,60 +38,65 @@ export default function MobileMenu({ isOpen, onClose }) {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-brand-ink text-white min-[1400px]:hidden"
+      className="fixed inset-0 z-50 flex flex-col bg-brand-paper text-brand-ink xl:hidden"
       role="dialog"
       aria-modal="true"
       aria-label="Mobile navigation"
     >
-      <div className="flex h-full flex-col px-5 pb-8 pt-5 sm:px-8">
-        <div className="flex items-center justify-between">
+      <div className="border-b border-brand-line bg-brand-white">
+        <div className="flex h-[70px] items-center justify-between px-5 sm:px-8">
           <Link
-            className="font-instrument text-xl font-semibold tracking-[-0.04em]"
+            className="inline-flex shrink-0 items-center"
             href="/"
+            aria-label="Rahman Plastic Surgery home"
             onClick={handleClose}
           >
-            Rahman <span className="font-normal text-white/60">Plastic Surgery</span>
+            <Image
+              src="/assets/logo-plastic.png"
+              alt="Rahman Plastic Surgery"
+              width={2172}
+              height={724}
+              className="h-auto w-[166px] sm:w-[190px]"
+            />
           </Link>
           <button
-            className="inline-flex size-11 items-center justify-center rounded-full border border-white/20"
+            className="inline-flex size-11 items-center justify-center rounded-full text-brand-ink transition-colors hover:text-brand-primary-hover"
             type="button"
             aria-label="Close menu"
             onClick={handleClose}
           >
-            <X aria-hidden="true" size={20} />
+            <X aria-hidden="true" size={22} />
           </button>
         </div>
+      </div>
 
-        <nav className="mt-16" aria-label="Mobile navigation">
-          <ul className="space-y-2">
-            {navigationItems.map((item, index) => (
-              <li key={item.label}>
+      <div className="flex min-h-0 flex-1 flex-col px-5 sm:px-8">
+        <nav className="min-h-0 flex-1 overflow-y-auto py-8" aria-label="Mobile navigation">
+          <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">Menu</p>
+          <ul className="mt-6">
+            {navigationItems.map((item) => (
+              <li key={item.label} className="border-b border-brand-line">
                 {item.hasSubmenu ? (
                   <>
                     <button
                       type="button"
-                      className="group flex w-full items-center justify-between border-b border-white/15 py-4 font-instrument text-3xl font-medium tracking-[-0.04em] transition-colors hover:text-brand-soft-blue"
+                      className="flex min-h-14 w-full items-center justify-between py-4 text-left font-instrument text-[1.75rem] font-semibold tracking-[-0.04em] text-brand-ink transition-colors hover:text-brand-primary-hover"
                       aria-expanded={expandedServices}
                       onClick={() => setExpandedServices((open) => !open)}
                     >
-                      <span>
-                        <span className="mr-4 text-xs font-bold tracking-[0.16em] text-brand-primary">
-                          0{index + 1}
-                        </span>
-                        {item.label}
-                      </span>
+                      {item.label}
                       <ChevronDown
                         aria-hidden="true"
-                        size={22}
-                        className={`transition-transform ${expandedServices ? "rotate-180" : ""}`}
+                        size={20}
+                        className={`shrink-0 text-brand-muted transition-transform ${expandedServices ? "rotate-180" : ""}`}
                       />
                     </button>
                     {expandedServices ? (
-                      <ul className="border-b border-white/15 py-2 pl-8">
+                      <ul className="mb-4 ml-1 border-l border-brand-primary/40 pl-5">
                         {item.submenu.map((subItem) => (
                           <li key={subItem.href}>
                             <Link
-                              className="block py-3 text-sm font-medium uppercase tracking-[0.12em] text-white/80 transition-colors hover:text-white"
+                              className="flex min-h-11 items-center text-sm font-bold uppercase tracking-[0.14em] text-brand-body transition-colors hover:text-brand-ink"
                               href={subItem.href}
                               onClick={handleClose}
                             >
@@ -102,17 +109,11 @@ export default function MobileMenu({ isOpen, onClose }) {
                   </>
                 ) : (
                   <Link
-                    className="group flex items-center justify-between border-b border-white/15 py-4 font-instrument text-3xl font-medium tracking-[-0.04em] transition-colors hover:text-brand-soft-blue"
+                    className="flex min-h-14 items-center py-4 font-instrument text-[1.75rem] font-semibold tracking-[-0.04em] text-brand-ink transition-colors hover:text-brand-primary-hover"
                     href={item.href}
                     onClick={handleClose}
                   >
-                    <span>
-                      <span className="mr-4 text-xs font-bold tracking-[0.16em] text-brand-primary">
-                        0{index + 1}
-                      </span>
-                      {item.label}
-                    </span>
-                    <ArrowRight aria-hidden="true" className="transition-transform group-hover:translate-x-1" size={22} />
+                    {item.label}
                   </Link>
                 )}
               </li>
@@ -120,13 +121,37 @@ export default function MobileMenu({ isOpen, onClose }) {
           </ul>
         </nav>
 
-        <div className="mt-auto grid gap-3 pt-8">
-          <Button href={getWhatsAppUrl()} variant="light" onClick={handleClose}>
-            WhatsApp Us
-          </Button>
-          <Button href="/contact#consultation" variant="secondary" onClick={handleClose}>
-            Book Consultation
-          </Button>
+        <div className="shrink-0 border-t border-brand-line bg-brand-paper pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-5">
+          <a
+            className="inline-flex min-h-11 items-center gap-2 text-sm text-brand-body transition-colors hover:text-brand-ink"
+            href={getTelUrl()}
+          >
+            <Phone aria-hidden="true" size={16} className="text-brand-primary" strokeWidth={1.5} />
+            <span>
+              <span className="font-bold text-brand-ink">{siteConfig.phone}</span>
+              <span className="text-brand-muted"> · Call us</span>
+            </span>
+          </a>
+
+          <div className="mt-4 grid grid-cols-2 gap-3">
+            <Button
+              href={getWhatsAppUrl()}
+              variant="soft"
+              className="w-full gap-2 px-3 text-xs sm:px-4 sm:text-sm"
+              onClick={handleClose}
+            >
+              <WhatsAppIcon className="size-4 shrink-0" />
+              WhatsApp
+            </Button>
+            <Button
+              href="/contact#consultation"
+              variant="primary"
+              className="w-full px-3 text-xs sm:px-4 sm:text-sm"
+              onClick={handleClose}
+            >
+              Consultation
+            </Button>
+          </div>
         </div>
       </div>
     </div>

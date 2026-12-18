@@ -1,12 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { Clock3, MapPin, Menu, MessageCircle, Phone } from "lucide-react";
+import { Clock3, MapPin, Menu, Phone } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { navigationItems } from "@/data/navigation";
 import { contactPhones, getGoogleMapsUrl, getMainBranch, getTelUrl, getWhatsAppUrl, siteConfig } from "@/data/site";
 import Button from "@/components/ui/Button";
+import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
 import MobileMenu from "./MobileMenu";
 import NavServicesDropdown from "./NavServicesDropdown";
 
@@ -80,11 +81,30 @@ export default function Header() {
                 </span>
               </div>
             </div>
+
+            <div className="flex items-center gap-1 xl:hidden">
+              <a
+                className="inline-flex size-11 items-center justify-center rounded-full text-brand-ink transition-colors hover:text-brand-primary-hover"
+                href={getWhatsAppUrl()}
+                aria-label="Chat with us on WhatsApp"
+              >
+                <WhatsAppIcon />
+              </a>
+              <button
+                className="inline-flex size-11 items-center justify-center rounded-full text-brand-ink transition-colors hover:text-brand-primary-hover"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded={isMenuOpen}
+                onClick={() => setIsMenuOpen(true)}
+              >
+                <Menu aria-hidden="true" size={23} />
+              </button>
+            </div>
           </div>
         </div>
 
-        <div className="border-b border-brand-line">
-          <div className="mx-auto hidden h-[64px] max-w-[1280px] items-center justify-between px-5 sm:px-8 lg:px-12 xl:flex">
+        <div className="hidden border-b border-brand-line xl:block">
+          <div className="mx-auto flex h-[64px] max-w-[1280px] items-center justify-between px-5 sm:px-8 lg:px-12">
             <nav className="flex min-w-0 items-center" aria-label="Primary navigation">
               <ul className="flex items-center gap-9 text-[13px] font-normal uppercase tracking-[0.14em] 2xl:gap-11">
                 {navigationItems.map((item) =>
@@ -120,25 +140,6 @@ export default function Header() {
                 Consultation
               </Button>
             </div>
-          </div>
-
-          <div className="flex h-[64px] items-center justify-end gap-1 px-5 sm:px-8 lg:px-12 xl:hidden">
-            <a
-              className="inline-flex size-11 items-center justify-center rounded-full text-brand-ink transition-colors hover:text-brand-primary-hover"
-              href={getWhatsAppUrl()}
-              aria-label="Chat with us on WhatsApp"
-            >
-              <MessageCircle aria-hidden="true" size={20} />
-            </a>
-            <button
-              className="inline-flex size-11 items-center justify-center rounded-full text-brand-ink transition-colors hover:text-brand-primary-hover"
-              type="button"
-              aria-label="Open menu"
-              aria-expanded={isMenuOpen}
-              onClick={() => setIsMenuOpen(true)}
-            >
-              <Menu aria-hidden="true" size={23} />
-            </button>
           </div>
         </div>
       </header>

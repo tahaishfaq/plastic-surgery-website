@@ -9,7 +9,7 @@ export default function WhyChooseSection() {
     <section id="about" className="scroll-mt-24">
       <div className="grid lg:grid-cols-2">
         <div className="flex flex-col justify-center bg-brand-ink px-5 py-16 text-white sm:px-10 lg:px-14 lg:py-24 xl:px-16">
-          <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary">
+          <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">
             {whyChooseContent.eyebrow}
           </p>
           <h2 className="mt-6 max-w-xl font-instrument text-4xl font-semibold leading-[1.02] tracking-[-0.04em] sm:text-5xl lg:text-[3.25rem]">

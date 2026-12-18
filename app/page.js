@@ -26,10 +26,10 @@ export default async function Home() {
   const featuredPosts = await getFeaturedHomepagePosts();
 
   return (
-    <div className="min-h-screen bg-[#F8F2EB]">
+    <div className="min-h-screen bg-brand-paper">
       <Header />
       <main id="main-content">
-        <section id="home" className="relative isolate overflow-hidden bg-[#F8F2EB] px-5 py-24 text-[#2B231E] sm:px-8 lg:min-h-[620px] lg:px-12 lg:py-32">
+        <section id="home" className="relative isolate overflow-hidden bg-brand-paper px-5 py-24 text-brand-ink sm:px-8 lg:min-h-[620px] lg:px-12 lg:py-32">
           <Image
             src="/assets/hero-clinic.png"
             alt=""
@@ -38,13 +38,13 @@ export default async function Home() {
             sizes="100vw"
             className="object-cover object-center"
           />
-          <div aria-hidden="true" className="absolute inset-0 bg-[#F8F2EB]/35" />
+          <div aria-hidden="true" className="absolute inset-0 bg-brand-paper/35" />
           <div className="relative z-10 mx-auto flex max-w-[1280px] flex-col justify-end lg:min-h-[360px]">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#A88D70]">{siteConfig.name}</p>
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-primary-hover">{siteConfig.name}</p>
             <h1 className="mt-5 max-w-[930px] font-instrument text-5xl font-semibold leading-[0.98] tracking-[-0.05em] sm:text-6xl lg:text-7xl">
               <HighlightedWord tone="light">Transform</HighlightedWord> Your Body With Confidence
             </h1>
-            <p className="mt-6 max-w-xl text-base leading-7 text-[#665D57] sm:text-lg">
+            <p className="mt-6 max-w-xl text-base leading-7 text-brand-body sm:text-lg">
               Expert Tummy Tuck and Liposuction procedures for natural-looking results.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">

@@ -18,7 +18,7 @@ export default function ProcedureCard({ card, compact = false }) {
 
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         {card.category ? (
-          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-primary">{card.category}</p>
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-primary-hover">{card.category}</p>
         ) : null}
         <h3 className={`font-bold text-brand-ink ${card.category ? "mt-3" : ""} ${compact ? "text-base" : "text-lg"}`}>
           {card.title}

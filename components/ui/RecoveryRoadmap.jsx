@@ -59,7 +59,7 @@ function RoadmapStepCard({ step, align }) {
           <span className="inline-flex min-w-11 items-center justify-center rounded-[2px] bg-brand-soft-blue px-2.5 py-1.5 font-instrument text-sm font-semibold tracking-[-0.02em] text-brand-primary">
             {step.number}
           </span>
-          <div className="flex size-10 shrink-0 items-center justify-center rounded-[2px] border border-brand-line bg-[#f7f1e8]/70 text-brand-primary">
+          <div className="flex size-10 shrink-0 items-center justify-center rounded-[2px] border border-brand-line bg-brand-paper text-brand-primary">
             <Icon aria-hidden="true" size={18} strokeWidth={1.5} />
           </div>
         </div>

@@ -10,8 +10,8 @@ export default function DoctorsTeaserSection() {
             Surgeon-led care
           </h2>
           <p className="mt-4 text-base leading-7 text-brand-body">
-            Meet the clinical team behind Rahman Plastic Surgery. Profiles are provisional until client-approved bios and
-            photography are supplied.
+            Meet the clinical team behind Rahman Plastic Surgery. Review consultant profiles, qualifications, and branch
+            roles before booking a consultation.
           </p>
         </div>
         <Button href="/doctors">Meet Our Surgeons</Button>

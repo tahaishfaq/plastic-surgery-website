@@ -38,7 +38,7 @@ export default function BlogCard({ post, headingLevel = 2, horizontal = false, p
 
       <div className="flex flex-1 flex-col p-6 sm:p-8">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-bold uppercase tracking-[0.12em]">
-          <span className="text-brand-primary">{post.category}</span>
+          <span className="text-brand-primary-hover">{post.category}</span>
           <span aria-hidden="true" className="h-px w-5 bg-brand-line" />
           <time className="text-brand-muted" dateTime={post.publishedAt}>
             {formatBlogDate(post.publishedAt)}
